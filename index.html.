@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Digital Journal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>My Digital Journal</h1>
+    <p>Your thoughts, your memories, your space.</p>
+  </header>
+
+  <main>
+    <section class="journal-form">
+      <h2>Write Today's Entry</h2>
+
+      <input type="text" id="title"
+        placeholder="Entry title">
+
+      <select id="mood">
+        <option value="Happy">😊 Happy</option>
+        <option value="Sad">😢 Sad</option>
+        <option value="Excited">🤩 Excited</option>
+        <option value="Normal">😐 Normal</option>
+      </select>
+
+      <textarea id="content"
+        placeholder="Write your thoughts here..."></textarea>
+
+      <button id="saveBtn" onclick="saveEntry()">
+        Save Entry
+      </button>
+    </section>
+
+    <section>
+      <h2>My Journal Entries</h2>
+
+      <input type="text" id="search"
+        placeholder="Search entries..."
+        oninput="displayEntries()">
+
+      <div id="entries"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
